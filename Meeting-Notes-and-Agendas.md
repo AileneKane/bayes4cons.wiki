@@ -15,5 +15,14 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 > * Bayesian workflow diagram & Adaptive management diagram
 > * something showing the idea of statistical models aligning/matching with the structure of the data (including hierarchy, hidden states, uncertainty) 
 3. Set next steps and meeting
+> * Next meeting: September 18, 2pm PAcific 
+> * Dierdre and Mao will work on updating Box 1 (Defining Bayesian Analysis)
+> * Ailene will rework main text of manuscript with three main benefits in mind (iteratice, propagating uncertainty, flexibility to accomodate complex data)
+> * Harold will keep working on Adaptive managenet/Bayesian workflow figure (See mural link below)
+
+
 
 ### Notes From the meeting
+We brainstormed an adaptive management-bayesian workflow-policy iterative cycle diagram here: https://app.mural.co/t/cbd20learning5057/m/cbd20learning5057/1724780979033/bd468a886b500698572410343bb562548cfc1c1f?sender=u3524f573fe20a185852a2851
+
+We realized that another benefit of Bayesian for conservation is the iterative process, which mirrors the iterative process of adaptive management and policy cycles. 
