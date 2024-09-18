@@ -6,18 +6,21 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 3. Discussion, brainstorming workflow diagram or other figure to highlight benefits of bayesian for conservation under climate change (including updates from Harold's progress)
 4. Set next steps and meeting
 
-
 ### Notes From the meeting
 1. Ailene has made some progress on updating the manuscript and incorporating everyone's feedback, but is not done and is not ready to yet share the updated version!
 2. Mao and Dierdre made new outline for Box 1, will be good to tie case studies to terms and order in this box. 
 3. A key message we'd like to get across in the figure is that modelling/analysis should be considered throughout the planning cycle (as opposed to previous version which included this only in "analysis" section"
-> *We discussed adding some lines/colors around the outside to highlight that modelling/bayesian steps can happen throughout this process and possibly adding some icons to the wheel to make this message in a more visual way too.
-> *Next meeting: OCtober 17, 3pm Pacific 
-> *Action items:
-> *All: Add any new ideas that come to you to our mural brainstorm on adaptive management cycles-bayesian workflow here (top right circle diagram is our current working version): https://app.mural.co/t/cbd20learning5057/m/cbd20learning5057/1724780979033/bd468a886b500698572410343bb562548cfc1c1f?sender=u3524f573fe20a185852a2851
-> *Dierdre and Mao will flesh out their outline of Box 1 (Defining Bayesian Analysis)
-> *Ailene will continue working on the main text of manuscript, removing more frequentist bashing and centering three main benefits to Bayesian (iterative, propagating uncertainty, flexibility to accommodate complex data)
-> *Ailene will reach out to Craig Leisher and/or others, cc’ing Harold, to ask about getting an editable version of the figure for us to modify the Adaptive management/Bayesian workflow figure (on [mural](https://app.mural.co/t/cbd20learning5057/m/cbd20learning5057/1724780979033/bd468a886b500698572410343bb562548cfc1c1f?sender=u3524f573fe20a185852a2851))
+> * We discussed adding some lines/colors around the outside to highlight that modelling/bayesian steps can happen throughout this process and possibly adding some icons to the wheel to make this message in a more visual way too.
+
+*** Next meeting: October 17, 3pm Pacific **
+
+**Action items before then:**
+* All: Add any new ideas that come to you to our mural brainstorm on adaptive management cycles-bayesian workflow (top right circle diagram is our current working version on [mural](https://app.mural.co/t/cbd20learning5057/m/cbd20learning5057/1724780979033/bd468a886b500698572410343bb562548cfc1c1f?sender=u3524f573fe20a185852a2851))
+* Dierdre and Mao will flesh out their outline of Box 1 (Defining Bayesian Analysis)
+* Ailene will continue working on the main text of manuscript, removing more frequentist bashing and centering three main benefits to Bayesian (iterative, propagating uncertainty, flexibility to accommodate complex data)
+* Ailene will reach out to Craig Leisher and/or others, cc’ing Harold, to ask about getting an editable version of the figure for us to modify the Adaptive management/Bayesian workflow figure (on [mural](https://app.mural.co/t/cbd20learning5057/m/cbd20learning5057/1724780979033/bd468a886b500698572410343bb562548cfc1c1f?sender=u3524f573fe20a185852a2851))
+
+
 ## August 27, 2024, 11am meeting via zoom
 ### Agenda
 1. Ailene summarizes feedback received, updates to, questions on, and vision for the manuscript 
