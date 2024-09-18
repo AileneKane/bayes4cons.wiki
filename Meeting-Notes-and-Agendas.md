@@ -1,5 +1,5 @@
 Welcome to the bayes4cons wiki! This space will be used for meeting notes and agendas, as we prepare our manuscript.
-## September 7, 2024, 2pm (Pacific Time) meeting via zoom
+## September 18, 2024, 2pm (Pacific Time) meeting via zoom
 ### Agenda
 1. Ailene shares updates/progress/questions from reworking main text of manuscript (three main benefits: iterate, propagating uncertainty, flexibility to accommodate complex data)
 2. Dierdre and Mao share updates/progress/questions from updating Box 1 (Defining Bayesian Analysis)
@@ -10,7 +10,8 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 
 
 ### Notes From the meeting
-
+1. Ailene has made some progress on updating the manuscript and incorporating everyone's feedback, but is not done and is not ready to yet share the updated version!
+2. Mao and Dierdre made new outline for Box 1, will be good to tie case studies to terms and order in this box. 
 ## August 27, 2024, 11am meeting via zoom
 ### Agenda
 1. Ailene summarizes feedback received, updates to, questions on, and vision for the manuscript 
@@ -26,10 +27,10 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 > * Bayesian workflow diagram & Adaptive management diagram
 > * something showing the idea of statistical models aligning/matching with the structure of the data (including hierarchy, hidden states, uncertainty) 
 3. Set next steps and meeting
-> * Next meeting: September 18, 2pm PAcific 
+> * Next meeting: September 18, 2pm Pacific 
 > * Dierdre and Mao will work on updating Box 1 (Defining Bayesian Analysis)
-> * Ailene will rework main text of manuscript with three main benefits in mind (iteratice, propagating uncertainty, flexibility to accomodate complex data)
-> * Harold will keep working on Adaptive managenet/Bayesian workflow figure (See mural link below)
+> * Ailene will rework main text of manuscript with three main benefits in mind (iterative, propagating uncertainty, flexibility to accommodate complex data- including from multiple sources)
+> * Harold will keep working on Adaptive management/Bayesian workflow figure (See mural link below)
 
 
 
