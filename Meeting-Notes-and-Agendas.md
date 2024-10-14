@@ -8,7 +8,7 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 
 ### Notes From the meeting
 
-* add here after meeting.
+* notes will be added here by Ailene after meeting.
 
 ## September 18, 2024, 2pm (Pacific Time) meeting via zoom
 ### Agenda
