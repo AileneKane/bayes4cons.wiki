@@ -23,6 +23,16 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 3. Discussion, brainstorming workflow diagram or other figure to highlight benefits of bayesian for conservation under climate change (including updates from Harold's progress)
 > * A key message we'd like to get across in the figure is that modelling/analysis should be considered throughout the planning cycle (as opposed to previous version which in1. Ailene has made some progress on updating the manuscript and incorporating everyone's feedback, but is not done and is not ready to yet share the updated version included this only in "analysis" section"
 4. Set next steps and meeting
+*** Next meeting: October 31, 3pm Pacific **
+Zoom link: [https://tnc.zoom.us/j/91635357763?from=addon](https://tnc.zoom.us/j/91635357763?from=addon)
+**Action items before then:**
+* All: Read [new version of manuscript](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf) and share feedback and edits with Ailene, who is especially wondering about:
+1. the order and flow/integration of the different pieces. Does it work? If not, what should we add/change?
+2. What case studies do we want to keep and how should we integrate them into the main text (we discussed a box of case studies vs a section in the text)?
+3. Box 1 
+Please share feedback via email, comments on [pdf](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf), comments in [Sweave file](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.Rnw), or in Issues [#22](https://github.com/AileneKane/bayes4cons/issues/22) and [#23](https://github.com/AileneKane/bayes4cons/issues/23)
+* All: Harold will work on Adaptive management/Bayesian workflow figure (Issue [#15](https://github.com/AileneKane/bayes4cons/issues/15))
+
 
 ### Notes From the meeting
 
