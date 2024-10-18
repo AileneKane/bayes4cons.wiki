@@ -13,6 +13,7 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 ### Notes From the meeting
 
 * notes will be added here by Ailene after meeting.
+* Ailene shared [this amazing crab costume idea](https://www.amberdohrenwend.com/the-cardboard-collective/2016/11/06/cardboard-hermit-crab-costume)
 
 ## September 18, 2024, 2pm (Pacific Time) meeting via zoom
 ### Agenda
