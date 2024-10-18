@@ -4,10 +4,9 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 1. Any new ideas/reflections on workflow diagram or other figure to highlight benefits of bayesian for conservation under climate change (including updates from Harold's progress)
 2. Dierdre and Mao share updates/progress/questions from updating Box 1 (Defining Bayesian Analysis)
 3. Ailene shares updates/progress/questions from reworking main text of manuscript
-* Please review and give feedback/edits via email (pdf), in .Rnw, or in Issue #22. I'm especially wanting feedback on the order and flow/integration of the different pieces. Does it work? If not, what should we add/change?
-* Help with Subtitles (Issue #23)
-* Revise Case Studies
-* 
+> * Ready for review and feedback/edits from team (via email (pdf), in .Rnw, or in Issue #22). I'm especially wanting feedback on the order and flow/integration of the different pieces. Does it work? If not, what should we add/change?
+> * Help with Subtitles (Issue #23)
+> * Revise Case Studies
 4. Set next steps and meeting
 
 ### Notes From the meeting
@@ -16,7 +15,8 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 
 * Ailene shared [this amazing crab costume idea](https://www.amberdohrenwend.com/the-cardboard-collective/2016/11/06/cardboard-hermit-crab-costume)
 * 
-> *** Next meeting: October 31, 3pm Pacific **
+> *** Next meeting: October 31, 3pm Pacific ***
+
 > Zoom link: [https://tnc.zoom.us/j/91635357763?from=addon](https://tnc.zoom.us/j/91635357763?from=addon)
 > **Action items before then:**
 > * All: Read [new version of manuscript](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf) and share feedback and edits with Ailene, who is especially wondering about:
