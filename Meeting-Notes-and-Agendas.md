@@ -15,6 +15,7 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 * We discussed a need to think critically about Case Studies, what and how to include them. We decided to all think about this as we read the new draft
 
 * Ailene shared [this amazing crab costume idea](https://www.amberdohrenwend.com/the-cardboard-collective/2016/11/06/cardboard-hermit-crab-costume)
+* 
 *** Next meeting: October 31, 3pm Pacific **
 Zoom link: [https://tnc.zoom.us/j/91635357763?from=addon](https://tnc.zoom.us/j/91635357763?from=addon)
 **Action items before then:**
