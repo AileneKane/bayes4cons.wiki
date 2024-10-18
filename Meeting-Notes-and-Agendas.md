@@ -16,15 +16,15 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 
 * Ailene shared [this amazing crab costume idea](https://www.amberdohrenwend.com/the-cardboard-collective/2016/11/06/cardboard-hermit-crab-costume)
 * 
-*** Next meeting: October 31, 3pm Pacific **
-Zoom link: [https://tnc.zoom.us/j/91635357763?from=addon](https://tnc.zoom.us/j/91635357763?from=addon)
-**Action items before then:**
-* All: Read [new version of manuscript](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf) and share feedback and edits with Ailene, who is especially wondering about:
-1. the order and flow/integration of the different pieces. Does it work? If not, what should we add/change?
-2. What case studies do we want to keep and how should we integrate them into the main text (we discussed a box of case studies vs a section in the text)?
-3. Box 1 
-Please share feedback via email, comments on [pdf](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf), comments in [Sweave file](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.Rnw), or in Issues [#22](https://github.com/AileneKane/bayes4cons/issues/22) and [#23](https://github.com/AileneKane/bayes4cons/issues/23)
-* All: Harold will work on Adaptive management/Bayesian workflow figure (Issue [#15](https://github.com/AileneKane/bayes4cons/issues/15))
+> *** Next meeting: October 31, 3pm Pacific **
+> Zoom link: [https://tnc.zoom.us/j/91635357763?from=addon](https://tnc.zoom.us/j/91635357763?from=addon)
+> **Action items before then:**
+> * All: Read [new version of manuscript](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf) and share feedback and edits with Ailene, who is especially wondering about:
+> > 1. the order and flow/integration of the different pieces. Does it work? If not, what should we add/change?
+> > 2. What case studies do we want to keep and how should we integrate them into the main text (we discussed a box of case studies vs a section in the text)?
+> > 3. Box 1 
+1. Please share feedback via email, comments on [pdf](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.pdf), comments in [Sweave file](https://github.com/AileneKane/bayes4cons/blob/main/docs/bayes4cons_doc.Rnw), or in Issues [#22](https://github.com/AileneKane/bayes4cons/issues/22) and [#23](https://github.com/AileneKane/bayes4cons/issues/23)
+* Harold will work on Adaptive management/Bayesian workflow figure (Issue [#15](https://github.com/AileneKane/bayes4cons/issues/15))
 
 
 
