@@ -1,6 +1,26 @@
 Welcome to the bayes4cons wiki! This space will be used for meeting notes and agendas, as we prepare our manuscript.
 ## October 17, 2024, 3pm (Pacific Time) meeting via zoom
 ### Agenda
+
+We discussed a need to refer to case studies more in text. For example, under iterative section, highlight case study 1 and refer to case study 3 as well (priors). 
+Also make priors and process for incorporating prior knowledge more explicit for Marie's case study. in using data on reproductive rates, we were able to update the prior so that it..
+Case Study 1 is good!
+
+Next steps:
+Mao and Deirdre will consolidate Boxes 1 and 2
+Mao and Deirdre will work on cleaning up their code for Case study 1, then ask harold/someone new to read/check
+
+Ailene will work on addressing comments, writing out case study, clean up code. 
+
+Ailene will follow up with MArie on her code
+
+We decided to make clear and well-compted scripts that can be followed ( but not an extensive tutorial or R markdown file). Code will be saved on github with a zenodo DOI? benefit of using zenodo is a timestamps github. we could make a separate/new repo with just these codes. Include session info/
+We like the following two titles of Dierdre's ideas:
+Adopting Bayesian Methods in conservation sciences
+The benefits of adopting Bayesian methods in conservation sciences
+
+## October 17, 2024, 3pm (Pacific Time) meeting via zoom
+### Agenda
 1. Any new ideas/reflections on workflow diagram or other figure to highlight benefits of bayesian for conservation under climate change (including updates from Harold's progress)
 2. Dierdre and Mao share updates/progress/questions from updating Box 1 (Defining Bayesian Analysis)
 3. Ailene shares updates/progress/questions from reworking main text of manuscript
