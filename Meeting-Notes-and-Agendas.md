@@ -2,7 +2,6 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 
 ## December 5, 2024, 1pm (Pacific Time) meeting via zoom
 ### Agenda
-Agenda:
 1)	Share updates/questions/progress on action items
 2)	Ailene’s questions that came up in addressing comments
 3)	Next steps to get manuscript submitted
