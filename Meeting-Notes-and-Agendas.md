@@ -1,4 +1,14 @@
 Welcome to the bayes4cons wiki! This space will be used for meeting notes and agendas, as we prepare our manuscript.
+
+## December 5, 2024, 1pm (Pacific Time) meeting via zoom
+### Agenda
+Agenda:
+1)	Share updates/questions/progress on action items
+2)	Ailene’s questions that came up in addressing comments
+3)	Next steps to get manuscript submitted
+
+Zoom meeting link: https://tnc.zoom.us/j/94177594539?from=addon, Meeting ID: 941 7759 4539
+
 ## November 1, 2024, 3pm (Pacific Time) meeting via zoom
 ### Agenda
 
