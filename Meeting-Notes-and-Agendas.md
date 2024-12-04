@@ -11,11 +11,11 @@ Mao and Deirdre will consolidate Boxes 1 and 2
 Mao and Deirdre will work on cleaning up their code for Case study 1, then ask harold/someone new to read/check
 For case studies, shorten to fit in a figure legend!
 
-Ailene will work on addressing comments, writing out case study, clean up code. HArodl can help with addressing things in manuscript, too, after Ailene takes a first pass. 
+Ailene will work on addressing comments, writing out case study, clean up code. Harold can help with addressing things in manuscript, too, after Ailene takes a first pass. 
 
 Ailene will follow up with Marie on her code
 
-We decided to make clear and well-compted scripts that can be followed ( but not an extensive tutorial or R markdown file). Code will be saved on github with a zenodo DOI? benefit of using zenodo is a timestamps github. we could make a separate/new repo with just these codes. Include session info/
+We decided to make clear and well-commented scripts that can be followed ( but not an extensive tutorial or R markdown file). Code will be saved on github with a zenodo DOI? benefit of using zenodo is a timestamps github. we could make a separate/new repo with just these codes. Include session info/
 We like the following two titles of Dierdre's ideas:
 Adopting Bayesian Methods in conservation sciences
 The benefits of adopting Bayesian methods in conservation sciences
