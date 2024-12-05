@@ -7,6 +7,7 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 > * Lizzies's idea for a new conceptual figure
 > * Lizzie's comment about bringing in IUCN
 > * Combining Box 1 and 2
+> * Title
 3)	Next steps to get manuscript submitted
 
 Zoom meeting link: https://tnc.zoom.us/j/94177594539?from=addon, Meeting ID: 941 7759 4539
