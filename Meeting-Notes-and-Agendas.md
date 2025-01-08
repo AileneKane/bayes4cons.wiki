@@ -7,7 +7,14 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 4) Next steps/action items/next meeting
 
 Zoom meeting link: https://tnc.zoom.us/j/94177594539?from=addon, Meeting ID: 941 7759 4539
+Notes
+We looked at harolds new conc diagram and offered some minor feedback- we liked it!
+We all made progress with Quarto and will finish it up before our Feb meeting
+We tried to help Marie with a stan coding question (how to give a starting value for the first item in a vector) but were not able to...
 
+Action items: 
+1) Finish up items from December meeting (below)
+2) Ailene will write abstract, make other revisions to ms and send on to everyone by Jan 25 to review by our Feb meeting.
 
 ## December 5, 2024, 1pm (Pacific Time) meeting via zoom
 ### Agenda
