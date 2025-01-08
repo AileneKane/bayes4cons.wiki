@@ -1,5 +1,5 @@
 Welcome to the bayes4cons wiki! This space will be used for meeting notes and agendas, as we prepare our manuscript.
-## January 8, 2024, 1pm (Pacific Time) meeting via zoom
+## January 8, 2025, 1pm (Pacific Time) meeting via zoom
 ### Agenda
 1) Share updates/questions/progress on action items
 2) Quarto - how's it going?
