@@ -1,4 +1,13 @@
 Welcome to the bayes4cons wiki! This space will be used for meeting notes and agendas, as we prepare our manuscript.
+## January 8, 2024, 1pm (Pacific Time) meeting via zoom
+### Agenda
+1) Share updates/questions/progress on action items
+2) Quarto - how's it going?
+3) New conceptual figure, other figure progress
+4) Next steps/action items/next meeting
+
+Zoom meeting link: https://tnc.zoom.us/j/94177594539?from=addon, Meeting ID: 941 7759 4539
+
 
 ## December 5, 2024, 1pm (Pacific Time) meeting via zoom
 ### Agenda
@@ -8,7 +17,12 @@ Welcome to the bayes4cons wiki! This space will be used for meeting notes and ag
 > * Lizzie's comment about bringing in IUCN
 > * Combining Box 1 and 2
 > * Title
-3)	Next steps to get manuscript submitted
+3)	Action items/Next steps:
+> * Convert examples and code into Quarto files! Mao/Dierdre/Lizzie will have Harold read theirs over and Marie and Ailene will trade files to test ([Issue #16](https://github.com/AileneKane/bayes4cons/issues/16))
+> * Harold will refine conceptual diagram brainstormed in December meeting ([Issue #26](https://github.com/AileneKane/bayes4cons/issues/26))
+> * Marie will make conceptual diagram of state-space/observation versus process models ([Issue #25](https://github.com/AileneKane/bayes4cons/issues/25))
+> * Ailene will draft a conceptual diagram that includes propagating uncertainty for NCS example ([Issue #27](https://github.com/AileneKane/bayes4cons/issues/27))
+> * Ailene will check in with Leithan about authorship
 
 Zoom meeting link: https://tnc.zoom.us/j/94177594539?from=addon, Meeting ID: 941 7759 4539
 
